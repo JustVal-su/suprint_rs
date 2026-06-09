@@ -29,7 +29,7 @@ suprint(your_text)
 
 #### Example with Lorem Ipsum
 
-![output example](./output.jpg)
+![output example](https://raw.githubusercontent.com/JustVal-su/suprint_rs/refs/heads/main/output.jpg)
 
 ### The suprint_return function
 
@@ -45,4 +45,4 @@ If you want your text to be printed with a specific style (for example, coloring
 
 #### Example with Lorem Ipsum
 
-![colored output example](./colored_input.jpg)
+![colored output example](https://raw.githubusercontent.com/JustVal-su/suprint_rs/refs/heads/main/colored_input.jpg)

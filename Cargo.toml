@@ -1,6 +1,6 @@
 [package]
 name = "suprint_rs"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 description = "A simple rust library to display text on multiple lines without cutting words."
 license = "MIT"
