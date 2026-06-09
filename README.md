@@ -22,3 +22,9 @@ suprint(format!("{}", your_text)); // works with the the following types : &str,
 // if your_text's type is &str, just use
 suprint(your_text)
 ```
+
+## Output
+
+Example with Lorem Ipsum
+
+![output example](./output.jpg)

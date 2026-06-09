@@ -1,5 +1,7 @@
 //! A simple rust library to display text on multiple lines without cutting words.
 use textwrap::wrap;
+/// Gets the terminal width and display the text on multiple lines without cutting words.
+///
 /// # Arguments
 /// string - The text that will be splitted to fit to the terminal width. It can be from the following types : &str, String, &String,Box<str>, Cow<'_, str> or any personalized type implementing AsRef<str>.
 ///
@@ -17,7 +19,7 @@ use textwrap::wrap;
 /// ```
 ///
 /// # Dependencies
-/// suprint_rs is built on top of textwrap to avoid cutting words and termsize to get the terminal width
+/// suprint_rs is built on top of textwrap to avoid cutting words and termsize to get the terminal width.
 ///
 /// # Note
 /// If the termsize library fail to get terminal width, a default width of 80 width will be set as it is commonly used in most terminals.
