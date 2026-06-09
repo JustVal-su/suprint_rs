@@ -1,6 +1,6 @@
 [package]
 name = "suprint_rs"
-version = "0.3.0"
+version = "1.0.0"
 edition = "2024"
 description = "A simple rust library to display text on multiple lines without cutting words."
 license = "MIT"
@@ -10,3 +10,6 @@ author = ["JustVal <just_val.dev@protonmail.com>"]
 [dependencies]
 textwrap = "0.16.2"
 termsize = "0.1"
+
+[dev-dependencies]
+colored = "3.1.1"
